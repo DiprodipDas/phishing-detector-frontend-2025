@@ -33,8 +33,8 @@ export default function Profile() {
         </h2>
         <p className="text-gray-700 leading-relaxed text-lg">
           Passionate full-stack developer with a strong focus on <span className="font-bold text-cyan-600">AI-powered cybersecurity</span>.
-          I built <span className="font-bold">PhishGuard AI</span> — a real-time phishing detection system using XGBoost, Flask, and React —
-          trained on 550K+ URLs with <span className="font-bold text-cyan-600">98.5% accuracy</span>.
+          I built <span className="font-bold">PhishGuard AI.</span> A real-time phishing detection system using XGBoost, Flask, and React .
+          Trained on 550K+ URLs with <span className="font-bold text-cyan-600">98.5% accuracy</span>.
         </p>
         <p className="text-gray-700 mt-4 leading-relaxed">
           I love turning complex machine learning models into beautiful, fast, and useful web applications that make the internet safer.
