@@ -3,21 +3,25 @@ import { Github, Linkedin, Mail, Globe, Code2, Coffee, MapPin, Calendar } from "
 export default function Profile() {
   return (
     <div className="max-w-4xl mx-auto">
-       {/* Hero Section  */}
+      {/* Hero Section  */}
       <div className="text-center mb-12">
         <div className="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-cyan-400 to-blue-600 p-1 shadow-2xl">
-          <div className="w-full h-full rounded-full bg-gray-200 border-4 border-white flex items-center justify-center text-5xl font-bold text-gray-700">
-            YD
+          <div className="w-full h-full rounded-full bg-gray-200 border-4 border-white overflow-hidden shadow-2xl">
+            <img
+              src="https://i.ibb.co.com/Kxw62nqn/515324858-10040358476085169-4171408418361104137-n.jpg"
+              alt="Biplab Paul"
+              className="w-full h-full object-cover rounded-full"
+            />
           </div>
         </div>
 
         <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-3">
-          Your Name
+          Biplab Paul
         </h1>
         <p className="text-2xl text-gray-600 font-medium">Full-Stack AI & Cybersecurity Developer</p>
         <p className="text-lg text-gray-500 mt-2 flex items-center justify-center gap-2">
           <MapPin className="w-5 h-5" />
-          Your City, Country
+          Dhaka Bangladesh
         </p>
       </div>
 
@@ -28,8 +32,8 @@ export default function Profile() {
           About Me
         </h2>
         <p className="text-gray-700 leading-relaxed text-lg">
-          Passionate full-stack developer with a strong focus on <span className="font-bold text-cyan-600">AI-powered cybersecurity</span>. 
-          I built <span className="font-bold">PhishGuard AI</span> — a real-time phishing detection system using XGBoost, Flask, and React — 
+          Passionate full-stack developer with a strong focus on <span className="font-bold text-cyan-600">AI-powered cybersecurity</span>.
+          I built <span className="font-bold">PhishGuard AI</span> — a real-time phishing detection system using XGBoost, Flask, and React —
           trained on 550K+ URLs with <span className="font-bold text-cyan-600">98.5% accuracy</span>.
         </p>
         <p className="text-gray-700 mt-4 leading-relaxed">
@@ -44,15 +48,15 @@ export default function Profile() {
           <div className="space-y-4">
             <a href="mailto:you@example.com" className="flex items-center gap-4 hover:opacity-90 transition">
               <Mail className="w-6 h-6" />
-              <span className="text-lg">you@example.com</span>
+              <span className="text-lg">biplab15@gmail.com</span>
             </a>
             <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 hover:opacity-90 transition">
               <Github className="w-6 h-6" />
-              <span className="text-lg">github.com/yourusername</span>
+              <span className="text-lg">github.com/biplabpaul</span>
             </a>
             <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 hover:opacity-90 transition">
               <Linkedin className="w-6 h-6" />
-              <span className="text-lg">linkedin.com/in/yourprofile</span>
+              <span className="text-lg">linkedin.com/in/biplabpaul</span>
             </a>
           </div>
         </div>
@@ -60,7 +64,7 @@ export default function Profile() {
         <div className="bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl p-8 text-white shadow-xl">
           <h3 className="text-2xl font-bold mb-6">Tech Stack</h3>
           <div className="grid grid-cols-3 gap-4 text-center">
-            {["Python", "React", "Flask", "XGBoost", "Tailwind", "Docker"].map((tech) => (
+            {["Python", "React", "Flask", "XGBoost", "Tailwind", "JavaScript"].map((tech) => (
               <div key={tech} className="bg-white/20 backdrop-blur-sm rounded-lg py-3 font-semibold">
                 {tech}
               </div>

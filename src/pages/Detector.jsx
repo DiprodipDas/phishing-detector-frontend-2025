@@ -177,7 +177,7 @@ export default function Detector() {
 
       {/* Footer Note */}
       <p className="text-center text-gray-500 mt-10 text-sm">
-        Powered by XGBoost AI • Trained on 550K+ URLs • Updated 2025
+        Powered by XGBoost AI • Trained on 550K+ URLs • Made by <span className="text-red-600 text-bold">Biplab Paul</span>
       </p>
     </div>
   )

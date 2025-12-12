@@ -9,23 +9,23 @@ export default function About() {
   ]
 
   return (
-    <div className="max-w-5xl mx-auto">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       {/* Hero Section */}
-      <div className="text-center mb-16">
-        <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-6">
+      <div className="text-center mb-12 sm:mb-16">
+        <h1 className="text-4xl sm:text-5xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-6">
           About PhishGuard AI
         </h1>
-        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-4 sm:px-0">
           Next-generation phishing detection powered by advanced machine learning. 
           We protect millions of users daily by identifying malicious websites in real-time.
         </p>
       </div>
 
       {/* Mission Card */}
-      <div className="bg-gradient-to-r from-blue-600 to-cyan-600 rounded-2xl p-10 text-white mb-12 shadow-12 shadow-2xl">
+      <div className="bg-gradient-to-r from-blue-600 to-cyan-600 rounded-2xl p-8 sm:p-10 text-white mb-12 shadow-2xl mx-4 sm:mx-0">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-6">Our Mission</h2>
-          <p className="text-xl leading-relaxed opacity-95">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Our Mission</h2>
+          <p className="text-lg sm:text-xl leading-relaxed opacity-95">
             To make the internet a safer place by making state-of-the-art phishing detection 
             accessible to everyone instantly, accurately, and for free.
           </p>
@@ -33,56 +33,50 @@ export default function About() {
       </div>
 
       {/* Stats Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-12 sm:mb-16 px-4 sm:px-0">
         {stats.map((stat, i) => (
           <div
             key={i}
-            className="bg-white rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-shadow border border-gray-100"
+            className="bg-white rounded-xl p-5 sm:p-6 text-center shadow-lg hover:shadow-xl transition-shadow border border-gray-100"
           >
-            <stat.icon className="w-12 h-12 mx-auto mb-4 text-cyan-600" />
-            <p className="text-3xl font-bold text-gray-800">{stat.value}</p>
-            <p className="text-gray-600 mt-2">{stat.label}</p>
+            <stat.icon className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 text-cyan-600" />
+            <p className="text-2xl sm:text-3xl font-bold text-gray-800">{stat.value}</p>
+            <p className="text-sm sm:text-base text-gray-600 mt-1 sm:mt-2">{stat.label}</p>
           </div>
         ))}
       </div>
 
       {/* Features Section */}
-      <div className="grid md:grid-cols-3 gap-8 mb-16">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 mb-12 sm:mb-16 px-4 sm:px-8 lg:px-0">
         <div className="text-center">
-          <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-5">
-            <Shield className="w-10 h-10 text-blue-600" />
+          <div className="w-16 h-16 sm:w-20 sm:h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-5">
+            <Shield className="w-9 h-9 sm:w-10 sm:h-10 text-blue-600" />
           </div>
-          <h3 className="text-xl font-bold mb-3">Real-Time Protection</h3>
-          <p className="text-gray-600">Instant analysis using 20+ intelligent URL & content features</p>
+          <h3 className="text-lg sm:text-xl font-bold mb-3">Real-Time Protection</h3>
+          <p className="text-gray-600 text-sm sm:text-base">Instant analysis using 20+ intelligent URL & content features</p>
         </div>
 
         <div className="text-center">
-          <div className="w-20 h-20 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-5">
-            <Brain className="w-10 h-10 text-cyan-600" />
+          <div className="w-16 h-16 sm:w-20 sm:h-20 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-5">
+            <Brain className="w-9 h-9 sm:w-10 sm:h-10 text-cyan-600" />
           </div>
-          <h3 className="text-xl font-bold mb-3">AI-Powered Engine</h3>
-          <p className="text-gray-600">Trained on over half a million real phishing and legitimate sites</p>
+          <h3 className="text-lg sm:text-xl font-bold mb-3">AI-Powered Engine</h3>
+          <p className="text-gray-600 text-sm sm:text-base">Trained on over half a million real phishing and legitimate sites</p>
         </div>
 
         <div className="text-center">
-          <div className="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-5">
-            <Award className="w-10 h-10 text-purple-600" />
+          <div className="w-16 h-16 sm:w-20 sm:h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-5">
+            <Award className="w-9 h-9 sm:w-10 sm:h-10 text-purple-600" />
           </div>
-          <h3 className="text-xl font-bold mb-3">Trusted Technology</h3>
-          <p className="text-gray-600">Built with XGBoost — the same algorithm winning Kaggle competitions</p>
+          <h3 className="text-lg sm:text-xl font-bold mb-3">Trusted Technology</h3>
+          <p className="text-gray-600 text-sm sm:text-base">Built with XGBoost — the same algorithm winning Kaggle competitions</p>
         </div>
       </div>
 
       {/* Team / Credit */}
-      <div className="text-center py-12 bg-gray-50 rounded-2xl">
-        {/* <Users className="w-16 h-16 text-cyan-600 mx-auto mb-6" />
-        <h3 className="text-2xl font-bold text-gray-800 mb-4">Built with Passion</h3>
-        <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          Developed as a full-stack AI security project using React, Tailwind CSS, Flask, 
-          and XGBoost — combining beautiful design with cutting-edge machine learning.
-        </p> */}
-        <p className="text-sm text-gray-500 mt-6">
-          © 2025 PhishGuard AI • Open Source • Made by <span className="text-red-600 text-bold">Biplob Paul</span>
+      <div className="text-center py-10 sm:py-12 bg-gray-50 rounded-2xl mx-4 sm:mx-0">
+        <p className="text-sm text-gray-500 mt-6 px-4">
+          © 2025 PhishGuard AI • Open Source • Made by <span className="text-red-600 font-bold">Biplab Paul</span>
         </p>
       </div>
     </div>
