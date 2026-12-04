@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { Shield, AlertCircle, CheckCircle2, Loader2, Copy } from "lucide-react"
+const API_URL = import.meta.env.VITE_API_URL
 
 export default function Detector() {
   const [url, setUrl] = useState("")
@@ -14,7 +15,7 @@ export default function Detector() {
     setResult(null)
 
     try {
-      const res = await fetch("http://127.0.0.1:5000/predict", {
+      const res = await fetch(`${API_URL}/predict`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url: url.trim() }),
