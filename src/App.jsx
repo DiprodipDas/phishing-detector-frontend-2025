@@ -29,7 +29,7 @@ export default function App() {
             </span>
             PhishGuard AI
           </h1>
-          <p className="text-blue-300 text-sm mt-2">Advanced Phishing Detection System</p>
+          {/* <p className="text-blue-300 text-sm mt-2">Advanced Phishing Detection System</p> */}
         </div>
 
         <nav className="flex-1 p-6 space-y-2">
@@ -50,11 +50,11 @@ export default function App() {
         </nav>
 
         <div className="p-6 border-t border-blue-800 text-center">
-          <p className="text-blue-400 text-sm">
+          {/* <p className="text-blue-400 text-sm">
             Powered by <span className="font-bold text-cyan-300">XGBoost AI</span>
-          </p>
+          </p> */}
           <p className="text-xs text-blue-500 mt-1">
-            © 2025 PhishGuard by <span className="text-cyan-300">Biplab Paul</span>
+            © 2026 PhishGuard by <span className="text-cyan-300">Biplab Paul</span>
           </p>
         </div>
       </div>
@@ -106,10 +106,10 @@ export default function App() {
             </nav>
 
             <div className="absolute bottom-10 left-0 right-0 text-center">
-              <p className="text-blue-300 text-sm">
+              {/* <p className="text-blue-300 text-sm">
                 Powered by <span className="font-bold text-cyan-300">XGBoost AI</span>
-              </p>
-              <p className="text-xs text-blue-400 mt-2">© 2025 by Biplab Paul</p>
+              </p> */}
+              <p className="text-xs text-blue-400 mt-2">© 2026 || Biplab Paul</p>
             </div>
           </div>
         </div>

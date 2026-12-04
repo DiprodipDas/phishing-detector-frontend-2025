@@ -56,7 +56,7 @@ export default function Detector() {
           PhishGuard AI Detector
         </h1>
         <p className="text-xl text-gray-600">
-          Real-time AI-powered phishing detection • <span className="font-bold text-cyan-600">98.5% Accuracy</span>
+          Real-time AI-powered phishing detection
         </p>
       </div>
 
@@ -69,7 +69,7 @@ export default function Detector() {
               value={url}
               onChange={(e) => setUrl(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && checkPhishing()}
-              placeholder="https://example.com"
+              placeholder="https://example.com/login"
               className="w-full px-5 py-4 pr-12 text-lg border-2 border-gray-200 rounded-xl focus:border-cyan-500 focus:outline-none transition-colors"
               disabled={loading}
             />
@@ -103,6 +103,10 @@ export default function Detector() {
             )}
           </button>
         </div>
+
+        <p className="text-sm text-gray-500 -mt-3 mb-4">
+             Paste the full URL, including http:// or https://
+         </p>
 
         {/* Result Card */}
         {result && (
@@ -176,9 +180,9 @@ export default function Detector() {
       </div>
 
       {/* Footer Note */}
-      <p className="text-center text-gray-500 mt-10 text-sm">
-        Powered by XGBoost AI • Trained on 550K+ URLs • Made by <span className="text-red-600 text-bold">Biplab Paul</span>
-      </p>
+      {/* <p className="text-center text-gray-500 mt-10 text-sm">
+        Made by <span className="text-red-600 font-bold">Biplab Paul</span>
+      </p> */}
     </div>
   )
 }

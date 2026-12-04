@@ -25,7 +25,7 @@ export default function Profile() {
         </p>
       </div>
 
-      {/* Bio Card */}
+           {/* Bio Card */}
       <div className="bg-white rounded-2xl shadow-xl p-8 mb-10 border border-gray-100">
         <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
           <Code2 className="w-8 h-8 text-cyan-600" />
@@ -33,11 +33,7 @@ export default function Profile() {
         </h2>
         <p className="text-gray-700 leading-relaxed text-lg">
           Passionate full-stack developer with a strong focus on <span className="font-bold text-cyan-600">AI-powered cybersecurity</span>.
-          I built <span className="font-bold">PhishGuard AI.</span> A real-time phishing detection system using XGBoost, Flask, and React .
-          Trained on 550K+ URLs with <span className="font-bold text-cyan-600">98.5% accuracy</span>.
-        </p>
-        <p className="text-gray-700 mt-4 leading-relaxed">
-          I love turning complex machine learning models into beautiful, fast, and useful web applications that make the internet safer.
+          I built <span className="font-bold">PhishGuard AI</span>, a real-time phishing detection system using XGBoost, Flask, and React.
         </p>
       </div>
 
@@ -74,7 +70,7 @@ export default function Profile() {
       </div>
 
       {/* Fun Fact */}
-      <div className="text-center py-10 bg-gray-50 rounded-2xl">
+      {/* <div className="text-center py-10 bg-gray-50 rounded-2xl">
         <Coffee className="w-12 h-12 text-amber-600 mx-auto mb-4" />
         <p className="text-xl font-medium text-gray-700">
           This entire app was built with love, coffee, and a mission to fight phishing
@@ -83,7 +79,7 @@ export default function Profile() {
           <Calendar className="w-4 h-4" />
           Completed in December 2025
         </p>
-      </div>
+      </div> */}
     </div>
   )
 }
